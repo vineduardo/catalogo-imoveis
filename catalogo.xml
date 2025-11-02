@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Listings>
+  <!-- IMÓVEIS PARA VENDA -->
+  <Listing>
+    <ListingID>1001</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Apartamento Moderno no Centro</Title>
+    <Description>Lindo apartamento de 3 quartos, 2 banheiros, sala ampla, cozinha planejada e 2 vagas de garagem. Prédio com portaria 24h, piscina e academia. Localização privilegiada próximo a shoppings e supermercados.</Description>
+    <Price>450000</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>3</Bedrooms>
+    <Bathrooms>2</Bathrooms>
+    <Suites>1</Suites>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>95</Area>
+    <Address>Rua das Flores, 123</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80010-000</ZipCode>
+    <Neighborhood>Centro</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800</Image>
+    </Images>
+    <Features>Piscina, Academia, Portaria 24h, Elevador, Salão de festas</Features>
+  </Listing>
+
+  <Listing>
+    <ListingID>1002</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Casa Espaçosa com Jardim</Title>
+    <Description>Casa ampla com 4 quartos sendo 2 suítes, sala de estar e jantar, cozinha americana, área de serviço completa, quintal com churrasqueira e jardim. Garagem para 3 carros.</Description>
+    <Price>680000</Price>
+    <PropertyType>Casa</PropertyType>
+    <Bedrooms>4</Bedrooms>
+    <Bathrooms>3</Bathrooms>
+    <Suites>2</Suites>
+    <ParkingSpaces>3</ParkingSpaces>
+    <Area>180</Area>
+    <Address>Av. Sete de Setembro, 456</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80230-000</ZipCode>
+    <Neighborhood>Batel</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800</Image>
+    </Images>
+    <Features>Churrasqueira, Jardim, Área gourmet, Aquecimento solar</Features>
+  </Listing>
+
+  <Listing>
+    <ListingID>1003</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Cobertura Duplex Vista Panorâmica</Title>
+    <Description>Espetacular cobertura duplex com 250m², 4 suítes, lavabo, 2 salas, cozinha gourmet, área de lazer privativa com piscina, churrasqueira e vista panorâmica da cidade. 4 vagas de garagem.</Description>
+    <Price>1250000</Price>
+    <PropertyType>Cobertura</PropertyType>
+    <Bedrooms>4</Bedrooms>
+    <Bathrooms>5</Bathrooms>
+    <Suites>4</Suites>
+    <ParkingSpaces>4</ParkingSpaces>
+    <Area>250</Area>
+    <Address>Rua Comendador Araújo, 789</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80420-000</ZipCode>
+    <Neighborhood>Batel</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800</Image>
+    </Images>
+    <Features>Piscina privativa, Churrasqueira, Vista panorâmica, Ar condicionado, Sistema de som ambiente</Features>
+  </Listing>
+
+  <!-- IMÓVEIS PARA ALUGUEL -->
+  <Listing>
+    <ListingID>2001</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Apartamento 2 Quartos Mobiliado</Title>
+    <Description>Apartamento completo e mobiliado, 2 quartos, 1 banheiro, sala, cozinha americana com eletrodomésticos. 1 vaga de garagem. Prédio com segurança 24h. Ideal para jovens profissionais.</Description>
+    <Price>2200</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>2</Bedrooms>
+    <Bathrooms>1</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>1</ParkingSpaces>
+    <Area>65</Area>
+    <Address>Rua Visconde de Guarapuava, 321</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80010-100</ZipCode>
+    <Neighborhood>Centro</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1502672260066-6bc6795627a8?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800</Image>
+    </Images>
+    <Features>Mobiliado, Portaria 24h, Próximo ao metrô</Features>
+  </Listing>
+
+  <Listing>
+    <ListingID>2002</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Kitnet Compacta e Funcional</Title>
+    <Description>Kitnet moderna e bem localizada, ambiente integrado com cama, armários, cozinha e banheiro. Perfeito para estudantes ou pessoas que trabalham na região central.</Description>
+    <Price>1200</Price>
+    <PropertyType>Kitnet</PropertyType>
+    <Bedrooms>1</Bedrooms>
+    <Bathrooms>1</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>0</ParkingSpaces>
+    <Area>28</Area>
+    <Address>Rua Marechal Deodoro, 654</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80010-010</ZipCode>
+    <Neighborhood>Centro</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800</Image>
+    </Images>
+    <Features>Mobiliado, Internet incluída, Condomínio baixo</Features>
+  </Listing>
+
+  <Listing>
+    <ListingID>2003</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Casa 3 Quartos com Quintal</Title>
+    <Description>Casa aconchegante com 3 quartos, sala, cozinha, banheiro social e área de serviço. Quintal amplo ideal para pets e crianças. 2 vagas de garagem cobertas.</Description>
+    <Price>3500</Price>
+    <PropertyType>Casa</PropertyType>
+    <Bedrooms>3</Bedrooms>
+    <Bathrooms>2</Bathrooms>
+    <Suites>1</Suites>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>120</Area>
+    <Address>Rua João Negrão, 987</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80230-150</ZipCode>
+    <Neighborhood>Rebouças</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800</Image>
+    </Images>
+    <Features>Quintal, Pet friendly, Churrasqueira, Portão eletrônico</Features>
+  </Listing>
+
+  <Listing>
+    <ListingID>2004</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Apartamento 3 Quartos Vista Livre</Title>
+    <Description>Apartamento amplo e iluminado, 3 quartos sendo 1 suíte, 2 banheiros, sala com sacada, cozinha planejada, área de serviço. Condomínio completo com lazer. 2 vagas.</Description>
+    <Price>2800</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>3</Bedrooms>
+    <Bathrooms>2</Bathrooms>
+    <Suites>1</Suites>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>85</Area>
+    <Address>Av. Cândido de Abreu, 147</Address>
+    <City>Curitiba</City>
+    <State>PR</State>
+    <ZipCode>80530-000</ZipCode>
+    <Neighborhood>Centro Cívico</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1565623006069-e86c8ff2a7b2?w=800</Image>
+    </Images>
+    <Features>Piscina, Academia, Playground, Salão de festas, Churrasqueira</Features>
+  </Listing>
+</Listings>
