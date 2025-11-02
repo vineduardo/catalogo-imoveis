@@ -1,171 +1,270 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Listings>
-  <!-- IMÓVEIS PARA VENDA -->
+  <!-- ==================== IMÓVEIS PARA ALUGUEL ==================== -->
+  
+  <!-- Aluguel 1: Apartamento Mobiliado Centro -->
   <Listing>
-    <ListingID>1001</ListingID>
-    <TransactionType>Venda</TransactionType>
-    <Title>Apartamento Moderno no Centro</Title>
-    <Description>Lindo apartamento de 3 quartos, 2 banheiros, sala ampla, cozinha planejada e 2 vagas de garagem. Prédio com portaria 24h, piscina e academia. Localização privilegiada próximo a shoppings e supermercados.</Description>
-    <Price>450000</Price>
-    <PropertyType>Apartamento</PropertyType>
-    <Bedrooms>3</Bedrooms>
-    <Bathrooms>2</Bathrooms>
-    <Suites>1</Suites>
-    <ParkingSpaces>2</ParkingSpaces>
-    <Area>95</Area>
-    <Address>Rua das Flores, 123</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80010-000</ZipCode>
-    <Neighborhood>Centro</Neighborhood>
-    <Images>
-      <Image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800</Image>
-    </Images>
-    <Features>Piscina, Academia, Portaria 24h, Elevador, Salão de festas</Features>
-  </Listing>
-
-  <Listing>
-    <ListingID>1002</ListingID>
-    <TransactionType>Venda</TransactionType>
-    <Title>Casa Espaçosa com Jardim</Title>
-    <Description>Casa ampla com 4 quartos sendo 2 suítes, sala de estar e jantar, cozinha americana, área de serviço completa, quintal com churrasqueira e jardim. Garagem para 3 carros.</Description>
-    <Price>680000</Price>
-    <PropertyType>Casa</PropertyType>
-    <Bedrooms>4</Bedrooms>
-    <Bathrooms>3</Bathrooms>
-    <Suites>2</Suites>
-    <ParkingSpaces>3</ParkingSpaces>
-    <Area>180</Area>
-    <Address>Av. Sete de Setembro, 456</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80230-000</ZipCode>
-    <Neighborhood>Batel</Neighborhood>
-    <Images>
-      <Image>https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800</Image>
-    </Images>
-    <Features>Churrasqueira, Jardim, Área gourmet, Aquecimento solar</Features>
-  </Listing>
-
-  <Listing>
-    <ListingID>1003</ListingID>
-    <TransactionType>Venda</TransactionType>
-    <Title>Cobertura Duplex Vista Panorâmica</Title>
-    <Description>Espetacular cobertura duplex com 250m², 4 suítes, lavabo, 2 salas, cozinha gourmet, área de lazer privativa com piscina, churrasqueira e vista panorâmica da cidade. 4 vagas de garagem.</Description>
-    <Price>1250000</Price>
-    <PropertyType>Cobertura</PropertyType>
-    <Bedrooms>4</Bedrooms>
-    <Bathrooms>5</Bathrooms>
-    <Suites>4</Suites>
-    <ParkingSpaces>4</ParkingSpaces>
-    <Area>250</Area>
-    <Address>Rua Comendador Araújo, 789</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80420-000</ZipCode>
-    <Neighborhood>Batel</Neighborhood>
-    <Images>
-      <Image>https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800</Image>
-    </Images>
-    <Features>Piscina privativa, Churrasqueira, Vista panorâmica, Ar condicionado, Sistema de som ambiente</Features>
-  </Listing>
-
-  <!-- IMÓVEIS PARA ALUGUEL -->
-  <Listing>
-    <ListingID>2001</ListingID>
+    <ListingID>ALU001</ListingID>
     <TransactionType>Aluguel</TransactionType>
-    <Title>Apartamento 2 Quartos Mobiliado</Title>
-    <Description>Apartamento completo e mobiliado, 2 quartos, 1 banheiro, sala, cozinha americana com eletrodomésticos. 1 vaga de garagem. Prédio com segurança 24h. Ideal para jovens profissionais.</Description>
-    <Price>2200</Price>
+    <Title>Apartamento Mobiliado Centro</Title>
+    <Description>Apartamento completamente mobiliado com 2 quartos no coração do centro da cidade. Ideal para profissionais que buscam praticidade e conforto. Vista panorâmica incrível da cidade.</Description>
+    <Price>3500</Price>
     <PropertyType>Apartamento</PropertyType>
     <Bedrooms>2</Bedrooms>
     <Bathrooms>1</Bathrooms>
     <Suites>0</Suites>
-    <ParkingSpaces>1</ParkingSpaces>
-    <Area>65</Area>
-    <Address>Rua Visconde de Guarapuava, 321</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80010-100</ZipCode>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>75</Area>
+    <Address>Rua das Flores</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>01000-000</ZipCode>
     <Neighborhood>Centro</Neighborhood>
     <Images>
-      <Image>https://images.unsplash.com/photo-1502672260066-6bc6795627a8?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800</Image>
     </Images>
-    <Features>Mobiliado, Portaria 24h, Próximo ao metrô</Features>
+    <Features>Mobiliado, 2 vagas, Vista panorâmica</Features>
   </Listing>
 
+  <!-- Aluguel 2: Casa Moderna Jardins -->
   <Listing>
-    <ListingID>2002</ListingID>
+    <ListingID>ALU002</ListingID>
     <TransactionType>Aluguel</TransactionType>
-    <Title>Kitnet Compacta e Funcional</Title>
-    <Description>Kitnet moderna e bem localizada, ambiente integrado com cama, armários, cozinha e banheiro. Perfeito para estudantes ou pessoas que trabalham na região central.</Description>
-    <Price>1200</Price>
-    <PropertyType>Kitnet</PropertyType>
-    <Bedrooms>1</Bedrooms>
-    <Bathrooms>1</Bathrooms>
-    <Suites>0</Suites>
-    <ParkingSpaces>0</ParkingSpaces>
-    <Area>28</Area>
-    <Address>Rua Marechal Deodoro, 654</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80010-010</ZipCode>
-    <Neighborhood>Centro</Neighborhood>
-    <Images>
-      <Image>https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800</Image>
-    </Images>
-    <Features>Mobiliado, Internet incluída, Condomínio baixo</Features>
-  </Listing>
-
-  <Listing>
-    <ListingID>2003</ListingID>
-    <TransactionType>Aluguel</TransactionType>
-    <Title>Casa 3 Quartos com Quintal</Title>
-    <Description>Casa aconchegante com 3 quartos, sala, cozinha, banheiro social e área de serviço. Quintal amplo ideal para pets e crianças. 2 vagas de garagem cobertas.</Description>
-    <Price>3500</Price>
+    <Title>Casa Moderna Jardins</Title>
+    <Description>Casa ampla e moderna no bairro Jardins, com 3 quartos, garagem espaçosa, jardim bem cuidado e área gourmet completa. Perfeita para famílias.</Description>
+    <Price>5800</Price>
     <PropertyType>Casa</PropertyType>
     <Bedrooms>3</Bedrooms>
     <Bathrooms>2</Bathrooms>
     <Suites>1</Suites>
     <ParkingSpaces>2</ParkingSpaces>
-    <Area>120</Area>
-    <Address>Rua João Negrão, 987</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80230-150</ZipCode>
-    <Neighborhood>Rebouças</Neighborhood>
+    <Area>150</Area>
+    <Address>Avenida Brasil</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>01430-000</ZipCode>
+    <Neighborhood>Bairro Jardins</Neighborhood>
     <Images>
-      <Image>https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800</Image>
     </Images>
-    <Features>Quintal, Pet friendly, Churrasqueira, Portão eletrônico</Features>
+    <Features>Garagem, Jardim, Área gourmet</Features>
   </Listing>
 
+  <!-- Aluguel 3: Studio Compacto -->
   <Listing>
-    <ListingID>2004</ListingID>
+    <ListingID>ALU003</ListingID>
     <TransactionType>Aluguel</TransactionType>
-    <Title>Apartamento 3 Quartos Vista Livre</Title>
-    <Description>Apartamento amplo e iluminado, 3 quartos sendo 1 suíte, 2 banheiros, sala com sacada, cozinha planejada, área de serviço. Condomínio completo com lazer. 2 vagas.</Description>
-    <Price>2800</Price>
+    <Title>Studio Compacto</Title>
+    <Description>Studio de 1 ambiente mobiliado, ideal para estudantes e jovens profissionais. Localizado próximo ao metrô no bairro Universitário, com fácil acesso a universidades e comércio.</Description>
+    <Price>1800</Price>
+    <PropertyType>Studio</PropertyType>
+    <Bedrooms>1</Bedrooms>
+    <Bathrooms>1</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>1</ParkingSpaces>
+    <Area>35</Area>
+    <Address>Rua dos Estudantes</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>05508-000</ZipCode>
+    <Neighborhood>Bairro Universitário</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800</Image>
+    </Images>
+    <Features>Mobiliado, Ideal para estudantes, Próximo ao metrô</Features>
+  </Listing>
+
+  <!-- Aluguel 4: Cobertura Luxo -->
+  <Listing>
+    <ListingID>ALU004</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Cobertura Luxo</Title>
+    <Description>Cobertura de alto padrão com 4 suítes, terraço com vista panorâmica da cidade, área gourmet completa e 3 vagas de garagem. Localizada no Alto da Boa Vista.</Description>
+    <Price>12000</Price>
+    <PropertyType>Cobertura</PropertyType>
+    <Bedrooms>4</Bedrooms>
+    <Bathrooms>5</Bathrooms>
+    <Suites>4</Suites>
+    <ParkingSpaces>3</ParkingSpaces>
+    <Area>250</Area>
+    <Address>Rua das Palmeiras</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>02515-000</ZipCode>
+    <Neighborhood>Alto da Boa Vista</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800</Image>
+    </Images>
+    <Features>Terraço, Vista panorâmica, 3 vagas</Features>
+  </Listing>
+
+  <!-- Aluguel 5: Sala Comercial -->
+  <Listing>
+    <ListingID>ALU005</ListingID>
+    <TransactionType>Aluguel</TransactionType>
+    <Title>Sala Comercial</Title>
+    <Description>Sala comercial moderna de 150m² na Avenida Paulista, com recepção, salas privativas e estacionamento. Ideal para escritórios e empresas.</Description>
+    <Price>8500</Price>
+    <PropertyType>Comercial</PropertyType>
+    <Bedrooms>0</Bedrooms>
+    <Bathrooms>2</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>3</ParkingSpaces>
+    <Area>150</Area>
+    <Address>Avenida Paulista</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>01310-100</ZipCode>
+    <Neighborhood>Bela Vista</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1497366216548-37526070297c?w=800</Image>
+    </Images>
+    <Features>Recepção, Salas privativas, Estacionamento</Features>
+  </Listing>
+
+  <!-- ==================== IMÓVEIS PARA VENDA ==================== -->
+  
+  <!-- Venda 1: Residencial Vista Verde -->
+  <Listing>
+    <ListingID>VEN001</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Residencial Vista Verde</Title>
+    <Description>Apartamentos de 2 e 3 quartos em lançamento no Bairro Jardim Primavera. Condomínio completo com área de lazer, piscina e academia. Excelente localização.</Description>
+    <Price>380000</Price>
     <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>2</Bedrooms>
+    <Bathrooms>2</Bathrooms>
+    <Suites>1</Suites>
+    <ParkingSpaces>1</ParkingSpaces>
+    <Area>65</Area>
+    <Address>Rua das Flores</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>04815-000</ZipCode>
+    <Neighborhood>Bairro Jardim Primavera</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800</Image>
+    </Images>
+    <Features>Área de lazer completa, Piscina, Academia</Features>
+  </Listing>
+
+  <!-- Venda 2: Condomínio Parque das Águas -->
+  <Listing>
+    <ListingID>VEN002</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Condomínio Parque das Águas</Title>
+    <Description>Casas em condomínio fechado com 3 e 4 quartos, área gourmet e segurança 24h. Localizado na tranquila Região dos Lagos.</Description>
+    <Price>650000</Price>
+    <PropertyType>Casa</PropertyType>
+    <Bedrooms>3</Bedrooms>
+    <Bathrooms>3</Bathrooms>
+    <Suites>2</Suites>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>180</Area>
+    <Address>Rua dos Lagos</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>04815-100</ZipCode>
+    <Neighborhood>Região dos Lagos</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800</Image>
+    </Images>
+    <Features>3 e 4 quartos, Área gourmet, Segurança 24h</Features>
+  </Listing>
+
+  <!-- Venda 3: Edifício Mirante Sunset -->
+  <Listing>
+    <ListingID>VEN003</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Edifício Mirante Sunset</Title>
+    <Description>Apartamentos de alto padrão no Centro com 3 suítes, varanda gourmet e vista panorâmica da cidade. Acabamento premium e localização privilegiada.</Description>
+    <Price>850000</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>3</Bedrooms>
+    <Bathrooms>4</Bathrooms>
+    <Suites>3</Suites>
+    <ParkingSpaces>2</ParkingSpaces>
+    <Area>120</Area>
+    <Address>Avenida Central</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>01000-000</ZipCode>
+    <Neighborhood>Centro</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800</Image>
+    </Images>
+    <Features>3 suítes, Varanda gourmet, Vista panorâmica</Features>
+  </Listing>
+
+  <!-- Venda 4: Residencial Bosque Feliz -->
+  <Listing>
+    <ListingID>VEN004</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Residencial Bosque Feliz</Title>
+    <Description>Apartamentos compactos de 1 e 2 quartos no Bairro Universitário. Ideal para investimento, próximo a universidades e com alta demanda para locação.</Description>
+    <Price>220000</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>1</Bedrooms>
+    <Bathrooms>1</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>1</ParkingSpaces>
+    <Area>45</Area>
+    <Address>Rua das Acácias</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>05508-000</ZipCode>
+    <Neighborhood>Bairro Universitário</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800</Image>
+    </Images>
+    <Features>1 e 2 quartos, Ideal para investimento, Próximo a universidades</Features>
+  </Listing>
+
+  <!-- Venda 5: Condomínio Solar das Palmeiras -->
+  <Listing>
+    <ListingID>VEN005</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Condomínio Solar das Palmeiras</Title>
+    <Description>Casas térreas e sobrados de 3 quartos com quintal e churrasqueira na Região Sul. Condomínio familiar com área verde e segurança.</Description>
+    <Price>480000</Price>
+    <PropertyType>Casa</PropertyType>
     <Bedrooms>3</Bedrooms>
     <Bathrooms>2</Bathrooms>
     <Suites>1</Suites>
     <ParkingSpaces>2</ParkingSpaces>
-    <Area>85</Area>
-    <Address>Av. Cândido de Abreu, 147</Address>
-    <City>Curitiba</City>
-    <State>PR</State>
-    <ZipCode>80530-000</ZipCode>
-    <Neighborhood>Centro Cívico</Neighborhood>
+    <Area>140</Area>
+    <Address>Rua das Palmeiras</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>04815-200</ZipCode>
+    <Neighborhood>Região Sul</Neighborhood>
     <Images>
-      <Image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800</Image>
-      <Image>https://images.unsplash.com/photo-1565623006069-e86c8ff2a7b2?w=800</Image>
+      <Image>https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800</Image>
     </Images>
-    <Features>Piscina, Academia, Playground, Salão de festas, Churrasqueira</Features>
+    <Features>3 quartos, Quintal, Churrasqueira</Features>
+  </Listing>
+
+  <!-- Venda 6: Edifício Sky Tower -->
+  <Listing>
+    <ListingID>VEN006</ListingID>
+    <TransactionType>Venda</TransactionType>
+    <Title>Edifício Sky Tower</Title>
+    <Description>Apartamentos comerciais e residenciais de studios e 1 quarto na Avenida Principal. Ideal para home office, com coworking no prédio e infraestrutura completa.</Description>
+    <Price>320000</Price>
+    <PropertyType>Apartamento</PropertyType>
+    <Bedrooms>1</Bedrooms>
+    <Bathrooms>1</Bathrooms>
+    <Suites>0</Suites>
+    <ParkingSpaces>1</ParkingSpaces>
+    <Area>38</Area>
+    <Address>Avenida Principal</Address>
+    <City>São Paulo</City>
+    <State>SP</State>
+    <ZipCode>01310-100</ZipCode>
+    <Neighborhood>Centro</Neighborhood>
+    <Images>
+      <Image>https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800</Image>
+    </Images>
+    <Features>Studios e 1 quarto, Ideal para home office, Coworking</Features>
   </Listing>
 </Listings>
